@@ -1,0 +1,31 @@
+{
+  "rvtm": {
+    "input_file": "RVTM.csv",
+    "header_row": 3,
+    "data_start_row": 4,
+    "columns": {
+      "requirement_id": "Requirement",
+      "req_text": "Text",
+      "environment": "Environment",
+      "scenario": "Scenario",
+      "pass_status": "Pass"
+    }
+  },
+  "separators": {
+    "environment": [",", " "],
+    "scenario": ["\n", ","]
+  },
+  "scenario_env_mapping": {
+    "asu": "Lab2",
+    "m": "Lab3"
+  },
+  "output": {
+    "output_file": "RVTM_Post_Processed.csv",
+    "not_mapped_value": "not_mapped",
+    "charts_dir": "charts"
+  },
+  "clustering": {
+    "n_clusters": 3,
+    "random_state": 42
+  }
+}
